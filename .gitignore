@@ -1,0 +1,15 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+*.mp4
+*.mp3
+ffmpeg_log.txt
+
+# IDE stuff
+.vscode/
+.idea/
